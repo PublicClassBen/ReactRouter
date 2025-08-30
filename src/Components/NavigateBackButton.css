@@ -1,0 +1,12 @@
+.NavigateBackButton {
+    background-color: rgb(28, 28, 73);
+    border-radius: 10%;
+    border: solid 2px green;
+    color: green;
+    height: 2rem;
+    width: 5rem;
+
+    position: fixed;
+    bottom: 30rem; 
+    left: 3rem; 
+}

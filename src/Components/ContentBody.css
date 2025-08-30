@@ -1,0 +1,12 @@
+.ContentBody {
+    width: 100%;
+    text-align: left;
+}
+
+.ContentBody h3 {
+    font-size: x-large;
+}
+
+.ContentBody p {
+    font-size: large;
+}

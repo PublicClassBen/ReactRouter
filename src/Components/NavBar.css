@@ -1,0 +1,14 @@
+.NavBar{
+    border: solid 2px whitesmoke;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
+nav a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: x-large;
+    margin: 1rem;
+}
