@@ -5,10 +5,10 @@ const NavBar = () => {
     return (
         <nav className='NavBar'>
             <NavLink to="/">Home</NavLink>
-            <NavLink to="/Mars">Mars</NavLink>
-            <NavLink to="/Venus">Venus</NavLink>
-            <NavLink to="/Orion_Nebula">Orion Nebula</NavLink>
-            <NavLink to="/Andromeda_Galaxy">Andromeda Galaxy</NavLink>
+            <NavLink to="/mars">Mars</NavLink>
+            <NavLink to="/venus">Venus</NavLink>
+            <NavLink to="/orion_nebula">Orion Nebula</NavLink>
+            <NavLink to="/andromeda_galaxy">Andromeda Galaxy</NavLink>
         </nav>
     )
 }
